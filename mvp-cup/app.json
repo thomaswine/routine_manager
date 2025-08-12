@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "MVP Cup",
+    "slug": "mvp-cup",
+    "scheme": "mvpcup",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": { "image": "./assets/splash.png", "resizeMode": "contain", "backgroundColor": "#ffffff" },
+    "updates": { "fallbackToCacheTimeout": 0 },
+    "assetBundlePatterns": ["**/*"],
+    "ios": { "supportsTablet": true },
+    "android": { "adaptiveIcon": { "foregroundImage": "./assets/adaptive-icon.png", "backgroundColor": "#ffffff" } },
+    "web": { "bundler": "metro", "favicon": "./assets/favicon.png" },
+    "extra": {
+      "OPENWEATHER_API_KEY": "cf95893402199c48ade98ced8ea595d8"
+    }
+  }
+}
